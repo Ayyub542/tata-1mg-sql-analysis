@@ -6,7 +6,6 @@ Solving 8 business problems for a simulated online pharmacy, diagnostics and con
 
 - **Period:** 1 January 2025 to 31 October 2026
 - **Database:** `tata1mg_db` (MySQL 8.0+)
-- **Source:** @analyticswithayushi
 
 | Table | Description |
 |---|---|
