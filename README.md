@@ -2,8 +2,6 @@
 
 Solving 8 business problems for a simulated online pharmacy, diagnostics and consultation business using MySQL.
 
-> **Disclaimer:** The data is simulated for learning. This project is not affiliated with or endorsed by Tata 1mg.
-
 ## Dataset
 
 - **Period:** 1 January 2025 to 31 October 2026
